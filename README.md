@@ -15,7 +15,7 @@ Welcome to **KelDev**! KelDev is an open-source platform where developers solve 
 Getting started is fast and straightforward:
 
 1. **Create an Account & Set Up Profile**  
-   Sign up on [KelDev](https://platform-dvoazj2pfjs66epbx6maig.streamlit.app) and complete your profile with your skills.
+   Sign up on [KelDev]([https://keldev-pjrvfttvbctfappmjunfkj.streamlit.app]) and complete your profile with your skills.
 
 2. **Claim a Task**  
    Click on **"Find work"** to discover all available tasks matching your tech stack.
